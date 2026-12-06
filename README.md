@@ -55,6 +55,8 @@ This section lists open source components. Commercial components and companies t
 - [Cedarling-sidecar](https://docs.jans.io/stable/cedarling/developer/sidecar/cedarling-sidecar-overview/) - OpenID [AuthZEN REST API](https://openid.github.io/authzen/) server for Cedar Policy authorization. :zap:
 - [Cedrus](https://github.com/stratusmedia/cedrus) - REST API server for Cedar Policy authorization, designed for internal infrastructure. It provides a multi-tenant authorization service.
 
+- [Carapace](https://github.com/clawdreyhepburn/carapace) - Cedar policy enforcement for AI agent tool calls (OpenClaw plugin)
+
 ## Language and Platform Integrations
 
 ### Official Bindings
