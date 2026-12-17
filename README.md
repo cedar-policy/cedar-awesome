@@ -101,6 +101,7 @@ This section lists open source components. Commercial components and companies t
 - [Cedar Analysis (SymCC)](https://docs.rs/cedar-policy-symcc) - Symbolic compiler that translates policies to SMT, so you can prove equivalence, subsumption, disjointness and never-errors properties. The analysis itself is verified in Lean. :office:
 - [cedar-policy-formatter](https://docs.rs/cedar-policy-formatter) - Official formatter library for Cedar policy source. :office:
 - [Opal](https://github.com/permitio/opal) - Policy and data administration, distribution, and real-time updates on top of Policy Agents.
+- [Raivana](https://github.com/michaelcgood/raivana) - Compiles plain-English access policies to Cedar (and Rego), checks them for conflicts, and cross-checks every decision against the Cedar engine; also serves an OpenID AuthZEN 1.0 decision point with a Cedar engine for MCP tool calls.
 
 ## Playgrounds and Policy Editors
 
