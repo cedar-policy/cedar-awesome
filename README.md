@@ -89,6 +89,7 @@ This section lists open source components. Commercial components and companies t
 - [Cedar for Kubernetes](https://github.com/upbound/kubernetes-cedar-authorizer) - Authorize and admit Kubernetes API requests with Cedar policies. :office:
 - [authorization-for-expressjs](https://github.com/cedar-policy/authorization-for-expressjs) - Official Express middleware that enforces Cedar policies on HTTP routes. :office:
 - [cedar-for-agents](https://github.com/cedar-policy/cedar-for-agents) - Official exploration of Cedar for authorizing AI agents and their tool calls. :office:
+- [Customshouse](https://github.com/kkschauhan/customshouse) - Checks what AI browser agents submit, with company rules written in Cedar.
 
 ## IDE and Editor Extensions
 
