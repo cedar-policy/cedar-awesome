@@ -89,6 +89,7 @@ This section lists open source components. Commercial components and companies t
 - [Cedar for Kubernetes](https://github.com/upbound/kubernetes-cedar-authorizer) - Authorize and admit Kubernetes API requests with Cedar policies. :office:
 - [authorization-for-expressjs](https://github.com/cedar-policy/authorization-for-expressjs) - Official Express middleware that enforces Cedar policies on HTTP routes. :office:
 - [cedar-for-agents](https://github.com/cedar-policy/cedar-for-agents) - Official exploration of Cedar for authorizing AI agents and their tool calls. :office:
+- [AgentTaint](https://github.com/Marouane2005/AgentTaint) - Apache-2.0 Python proxy for MCP tool calls that uses a Cedar policy to return ALLOW, CONFIRM or BLOCK, based on where each call's sensitive arguments came from. :zap:
 
 ## IDE and Editor Extensions
 
