@@ -27,6 +27,7 @@ Cedar lets you express authorization rules as readable policies, decouple them f
   - [Official Bindings](#official-bindings)
   - [Community Bindings](#community-bindings)
   - [Framework and Platform Integrations](#framework-and-platform-integrations)
+- [Projects using Cedar to protect agent behavior](#projects-using-cedar-to-protect-agent-behavior)
 - [IDE and Editor Extensions](#ide-and-editor-extensions)
 - [Tools](#tools)
 - [Playgrounds and Policy Editors](#playgrounds-and-policy-editors)
@@ -90,6 +91,10 @@ This section lists open source components. Commercial components and companies t
 - [authorization-for-expressjs](https://github.com/cedar-policy/authorization-for-expressjs) - Official Express middleware that enforces Cedar policies on HTTP routes. :office:
 - [cedar-for-agents](https://github.com/cedar-policy/cedar-for-agents) - Official exploration of Cedar for authorizing AI agents and their tool calls. :office:
 - [keycloak-cedar-authorization](https://github.com/embesozzi/keycloak-cedar-authorization) - Keycloak extension that adds Cedar policy support to Authorization Services, with OpenID AuthZEN integration for interoperable authorization decisions. :office:
+
+## Projects using Cedar to protect agent behavior
+
+- [Customshouse](https://github.com/kkschauhan/customshouse) - Checks what AI browser agents submit, with company rules written in Cedar.
 
 ## IDE and Editor Extensions
 
