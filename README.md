@@ -27,6 +27,7 @@ Cedar lets you express authorization rules as readable policies, decouple them f
   - [Official Bindings](#official-bindings)
   - [Community Bindings](#community-bindings)
   - [Framework and Platform Integrations](#framework-and-platform-integrations)
+- [Projects using Cedar to protect agent behavior](#projects-using-cedar-to-protect-agent-behavior)
 - [IDE and Editor Extensions](#ide-and-editor-extensions)
 - [Tools](#tools)
 - [Playgrounds and Policy Editors](#playgrounds-and-policy-editors)
@@ -89,6 +90,10 @@ This section lists open source components. Commercial components and companies t
 - [Cedar for Kubernetes](https://github.com/upbound/kubernetes-cedar-authorizer) - Authorize and admit Kubernetes API requests with Cedar policies. :office:
 - [authorization-for-expressjs](https://github.com/cedar-policy/authorization-for-expressjs) - Official Express middleware that enforces Cedar policies on HTTP routes. :office:
 - [cedar-for-agents](https://github.com/cedar-policy/cedar-for-agents) - Official exploration of Cedar for authorizing AI agents and their tool calls. :office:
+- [keycloak-cedar-authorization](https://github.com/embesozzi/keycloak-cedar-authorization) - Keycloak extension that adds Cedar policy support to Authorization Services, with OpenID AuthZEN integration for interoperable authorization decisions. :office:
+
+## Projects using Cedar to protect agent behavior
+
 - [Customshouse](https://github.com/kkschauhan/customshouse) - Checks what AI browser agents submit, with company rules written in Cedar.
 
 ## IDE and Editor Extensions
@@ -122,6 +127,7 @@ This section lists open source components. Commercial components and companies t
 
 - [Amazon](https://www.amazon.com/) - Creator of the Cedar, offers Amazon Verified Permissions, a managed service for authoring and evaluating Cedar policies.
 - [Delinia](https://delinea.com/strongdm) - StrongDM uses Cedar for fine-grained, zero-trust access control across infrastructure, databases, servers, and AI agents
+- [Dome Systems](https://www.domesystems.ai/) - An AI agent operations platform that uses Cedar policies to authorize governed tool and model calls.
 - [Gluu](https://gluu.org/) - Offers Cedarling, an embeddable and sidecar PDP powered by Cedar, that adds policy management, logging, data integration, token validation, and governance features needed by enterprises to deploy Cedar at scale.
 - [KeyCard.ai](http://keycard.ai/) - a runtime authorization platform for AI agents that supports Cedar to define authorization policies
 - [Permit.io](http://permit.io/) - Integrates Cedar policy support into its authorization platform via Cedar-agent (open source)
