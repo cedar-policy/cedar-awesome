@@ -95,6 +95,7 @@ This section lists open source components. Commercial components and companies t
 ## Projects using Cedar to protect agent behavior
 
 - [Customshouse](https://github.com/kkschauhan/customshouse) - Checks what AI browser agents submit, with company rules written in Cedar.
+- [Raivana](https://github.com/michaelcgood/raivana) - Compiles plain-English access policies to Cedar and Rego, and can use the Cedar engine to allow or deny MCP tool calls.
 
 ## IDE and Editor Extensions
 
