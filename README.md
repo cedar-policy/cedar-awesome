@@ -32,7 +32,7 @@ Cedar lets you express authorization rules as readable policies, decouple them f
 - [Tools](#tools)
 - [Playgrounds and Policy Editors](#playgrounds-and-policy-editors)
 - [Examples and Reference Applications](#examples-and-reference-applications)
-- [Companies with commercial products that use Cedar](#companies-with-commercial-products-that-use-cedar)
+- [Commercial authorization product providers](#commercial-authorization-product-providers)
 - [Papers and Research](#papers-and-research)
 - [Blogs and Articles](#blogs-and-articles)
 - [Videos](#videos)
